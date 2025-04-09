@@ -2,15 +2,20 @@
 @import "settings/colors";
 @import "settings/fonts";
 @import "settings/variables";
-
 // mixins
-// your files here
-
+@import "tools/mixins";
 // generic
 @import "generic/base";
-
 // elements
-// your files here
-
+@import "elements/card";
 // components
-// your files here
+@import "components/header";
+@import "components/AutoPromoBanner";
+@import "components/shortcuts";
+@import "components/recommended";
+@import "components/PaymentAd";
+@import "components/awards";
+@import "components/PaymentBanner";
+@import "components/footer";
+// objects
+@import "objects/container";

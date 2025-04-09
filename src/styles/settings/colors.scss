@@ -1,4 +1,45 @@
-// EXAMPLE !!
+//colors
 $c-white: #ffffff;
+$c-font-light: rgba(51, 51, 51, 0.4);
+$c-lightred: #F51047;
+$c-background: #F5F5F5;
+$c-background-shadow: rgb(0 0 0 / 0.1);
+$c-font-darkBlue: #233572;
+$c-font-grayBlue: #7A84A6;
+$c-light-blue: #95A8FF;
+$c-blue-semilight: #A1B6FF99;
+$c-pink: #FA95AE;
+$c-dark-pink: rgba(255, 0, 65, 0.78);
+$c-purple :#9665FF;
+$c-border-lightBlue: #BDCAED;
+$c-border-DarkBlue: #7A84A6;
+$c-light-gray: #DCE2F3;
+$c-gray-extralight: #E9EFFF;
+$dark-blue: #233572;
+$grayish-blue: #BDCAED;
+$light-purple: #95A8FF;
+$c-regal-blue: #233572;
+$c-light-periwinkle: #95A8FF;
+$c-pink-red: #F51047;
+$c-tulip : #FA95AE;
+$c-watermelon: #F489A3;
+$c-lavender-indigo: #9665FF;
+$c-translucent-white: #FFFFFF3D;
 
-$c-card-bg: $c-white;
+$c-dark-orchid: #8345C8;
+
+
+//cards
+$c-card-bg: #95A8FF, #FA95AE, #95A8FF, linear-gradient(#9665FF, #FA95AE);
+$c-card-text: #233572, #F51047, #233572, #9665FF;
+
+
+// payment
+$c-text-primary: $dark-blue;
+$c-text-secondary: $c-white;
+$c-mobile-app-border: $grayish-blue;
+
+
+$c-payment-section-bg: $light-purple;
+$c-payment-section-btn-border: $c-white;
+$c-payment-section-btn-bg-hover: $dark-blue;

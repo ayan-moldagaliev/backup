@@ -7,15 +7,26 @@ import tsconfigPaths from 'vite-tsconfig-paths'
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  plugins: [react(), eslint(), svgr({
-    include: "**/*.svg?react",
-  }), tsconfigPaths()],
+  plugins: [
+    react(),
+    eslint(),
+    svgr({
+      include: "**/*.svg?react",
+    }),
+    tsconfigPaths(),
+  ],
   resolve: {
     alias: {
+      '@assets': path.resolve(__dirname, 'src/assets'),
       '@styles': path.resolve(__dirname, 'src/styles'),
     },
   },
   build: {
     sourcemap: true
+  },
+  server: {
+    port: 5173,
+    strictPort: true,
+    host: "localhost",
   }
-})
+});

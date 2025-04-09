@@ -1,0 +1,129 @@
+.promo-banner {
+  background-color: $c-lightred;
+  max-width: 1200px;
+  width: 100%;
+  max-height: 100%;
+  height: 422px;
+  margin: 0 auto;
+  margin-top: 25px;
+  border-radius: 20px;
+  color: $c-white;
+  padding: 30px 30px 30px 30px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  @media (max-width: $screen-md-max) {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 565px;
+    padding: 45px 30px;
+  }
+}
+
+.promo-content {
+  max-width: 50%; // Ограничиваем ширину текста
+  padding-right: 20px; // Даем отступ справа
+
+  @media (max-width: $screen-md-max) {
+    max-width: 100%;
+    padding-right: 0;
+  }
+}
+
+.promo-title {
+  font-size: 60px;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 72px;
+
+  @media (max-width: $screen-md-max) {
+    font-size: 35px;
+    line-height: 36px;
+    text-align: center;
+  }
+}
+
+.promo-desc {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 22px;
+  max-width: 460px;
+
+  @media (max-width: $screen-md-max) {
+    font-size: 16px;
+    line-height: 18px;
+    text-align: center;
+    max-width: fit-content;
+  }
+}
+
+.promo-button {
+  background-color: $c-white;
+  border: none;
+  border-radius: 8px;
+  color: $c-lightred;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 24px;
+  margin-top: 20px;
+  padding: 15px 30px;
+  transition: background-color 300ms ease;
+
+  &:hover {
+    cursor: pointer;
+    background-color: rgba($c-white, 10%);
+  }
+
+  @media (max-width: $screen-md-max) {
+    border-radius: 6px;
+    padding: 14px 20px;
+  }
+}
+
+.promo-details {
+  font-size: 15px;
+  font-weight: 300;
+  line-height: 18px;
+  position: absolute;
+  right: 21px;
+  top: 18px;
+  text-align: right;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 300ms ease;
+
+  &:hover {
+    cursor: pointer;
+    color: rgba($c-white, 20%);
+  }
+
+  @media (max-width: $screen-md-max) {
+    top: unset;
+    right: unset;
+    bottom: 25px;
+  }
+}
+
+.promo-img {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 50%;
+  max-width: 670px;
+  z-index: -1;
+
+  @media (max-width: $screen-md-max) {
+    width: 460px;
+    object-fit: cover;
+    top: unset;
+    right: unset;
+    bottom: 20px;
+    transform: none;
+  }
+}

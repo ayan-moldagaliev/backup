@@ -1,0 +1,20 @@
+@mixin card-mixin {
+  @for $i from 1 through 4 {
+    &:nth-child(#{$i}){
+      background: nth($c-card-bg, $i);
+
+      .card-button {
+        color: nth($c-card-text, $i);
+      }
+    }
+  }
+}
+
+
+@mixin typography-base($fweight,$fsize,$fheight,$fcolor:black) {
+  font-weight:$fweight;
+  font-size: $fsize;
+  line-height:$fheight;
+  color:$fcolor;
+}
+

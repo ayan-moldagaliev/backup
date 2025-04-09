@@ -1,0 +1,57 @@
+.awards-section {
+  margin-top: 90px;
+  color: $c-font-darkBlue;
+
+  @media (max-width: $screen-sm-max) {
+    margin-top: 50px;
+  }
+}
+
+.awards-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h2 {
+    width: 100%;
+    text-align: center;
+    font-size: 40px;
+    line-height: 48px;
+    font-weight: 600;
+
+    @media (max-width: $screen-sm-max) {
+      margin: 0;
+    }
+  }
+}
+
+.awards-content {
+  margin-top: 45px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 15px;
+
+  @media (max-width: $screen-sm-max) {
+    justify-content: center;
+  }
+}
+
+.awards-container {
+  background-color: $c-gray-extralight;
+  border-radius: 20px;
+  padding: 40px 38.5px 35px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 390px;
+  align-items: center;
+}
+
+.awards-description {
+  margin-top: 35px;
+  text-align: center;
+  font-size: 15px;
+  line-height: 19px;
+}
