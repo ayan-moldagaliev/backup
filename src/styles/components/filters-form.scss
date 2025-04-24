@@ -1,0 +1,66 @@
+.filters-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  padding: 20px;
+  margin-bottom: 30px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background-color: #f5f7fa;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.filters-form:hover {
+  background-color: #ffffff;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.css-1t5upmc-MuiFormControl-root {
+  width: 48%;
+  margin-bottom: 16px;
+}
+
+.buttons-wrap {
+  flex-basis: 100%;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.css-1blvszr-MuiButtonBase-root-MuiButton-root {
+  padding: 10px 24px;
+  background-color: #007bff;
+  color: #fff;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+
+.css-1blvszr-MuiButtonBase-root-MuiButton-root:hover {
+  background-color: #0062cc;
+  transform: translateY(-2px);
+}
+
+.css-1blvszr-MuiButtonBase-root-MuiButton-root:active {
+  background-color: #004a99;
+  transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+  .filters-form {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .css-1t5upmc-MuiFormControl-root {
+    width: 100%;
+  }
+
+  .buttons-wrap {
+    justify-content: center;
+  }
+}

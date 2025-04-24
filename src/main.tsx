@@ -1,10 +1,10 @@
-import { StrictMode } from 'react';
+// libraries
 import { createRoot } from 'react-dom/client';
-import App from 'App';
+// components
+import App from 'components/App';
+// styles
 import 'styles/index.scss';
 
 createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
+  <App />,
 );

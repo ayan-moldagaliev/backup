@@ -7,15 +7,11 @@
 // generic
 @import "generic/base";
 // elements
-@import "elements/card";
+
 // components
-@import "components/header";
-@import "components/AutoPromoBanner";
-@import "components/shortcuts";
-@import "components/recommended";
-@import "components/PaymentAd";
-@import "components/awards";
-@import "components/PaymentBanner";
-@import "components/footer";
+
 // objects
 @import "objects/container";
+
+@import "components/filters-form";
+@import "components/table";
