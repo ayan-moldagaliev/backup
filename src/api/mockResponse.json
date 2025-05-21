@@ -1,0 +1,154 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "fullName": "John Doe",
+      "date": "2024-01-01",
+      "status": "active",
+      "category": "typeA"
+    },
+    {
+      "id": 2,
+      "fullName": "Jane Smith",
+      "date": "2024-02-15",
+      "status": "inactive",
+      "category": "typeB"
+    },
+    {
+      "id": 3,
+      "fullName": "Bob Johnson",
+      "date": "2024-03-20",
+      "status": "active",
+      "category": "typeA"
+    },
+    {
+      "id": 4,
+      "fullName": "Alice Brown",
+      "date": "2024-04-05",
+      "status": "active",
+      "category": "typeB"
+    },
+    {
+      "id": 5,
+      "fullName": "Michael Davis",
+      "date": "2024-05-10",
+      "status": "inactive",
+      "category": "typeB"
+    },
+    {
+      "id": 6,
+      "fullName": "Emily Wilson",
+      "date": "2024-06-01",
+      "status": "active",
+      "category": "typeA"
+    },
+    {
+      "id": 7,
+      "fullName": "Chris Miller",
+      "date": "2024-07-22",
+      "status": "inactive",
+      "category": "typeB"
+    },
+    {
+      "id": 8,
+      "fullName": "Olivia Taylor",
+      "date": "2024-08-18",
+      "status": "active",
+      "category": "typeA"
+    },
+    {
+      "id": 9,
+      "fullName": "Daniel Anderson",
+      "date": "2024-09-09",
+      "status": "inactive",
+      "category": "typeA"
+    },
+    {
+      "id": 10,
+      "fullName": "Sophia Thomas",
+      "date": "2024-10-31",
+      "status": "active",
+      "category": "typeB"
+    },
+    {
+      "id": 11,
+      "fullName": "James Jackson",
+      "date": "2024-11-11",
+      "status": "active",
+      "category": "typeA"
+    },
+    {
+      "id": 12,
+      "fullName": "Mia White",
+      "date": "2024-12-24",
+      "status": "inactive",
+      "category": "typeA"
+    },
+    {
+      "id": 13,
+      "fullName": "William Harris",
+      "date": "2024-01-15",
+      "status": "active",
+      "category": "typeB"
+    },
+    {
+      "id": 14,
+      "fullName": "Isabella Martin",
+      "date": "2024-02-28",
+      "status": "inactive",
+      "category": "typeB"
+    },
+    {
+      "id": 15,
+      "fullName": "Benjamin Thompson",
+      "date": "2024-03-12",
+      "status": "active",
+      "category": "typeA"
+    },
+    {
+      "id": 16,
+      "fullName": "Charlotte Garcia",
+      "date": "2024-04-20",
+      "status": "inactive",
+      "category": "typeB"
+    },
+    {
+      "id": 17,
+      "fullName": "Henry Martinez",
+      "date": "2024-05-06",
+      "status": "active",
+      "category": "typeB"
+    },
+    {
+      "id": 18,
+      "fullName": "Amelia Robinson",
+      "date": "2024-06-30",
+      "status": "inactive",
+      "category": "typeA"
+    },
+    {
+      "id": 19,
+      "fullName": "Lucas Clark",
+      "date": "2024-07-07",
+      "status": "active",
+      "category": "typeB"
+    },
+    {
+      "id": 20,
+      "fullName": "Evelyn Rodriguez",
+      "date": "2024-08-25",
+      "status": "inactive",
+      "category": "typeA"
+    }
+  ],
+  "pagination": {
+    "page": 1,
+    "pageSize": 25,
+    "totalPages": 10,
+    "totalRecords": 20
+  },
+  "sort": {
+    "field": "fullName",
+    "order": "asc"
+  }
+}
