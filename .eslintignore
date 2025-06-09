@@ -1,2 +1,6 @@
 *.config.js
 *.config.ts
+array-tasks.js
+loop-tasks.js
+object-tasks.js
+typescript-tasks.ts
