@@ -5,18 +5,22 @@
   font-weight: bold;
 }
 // End of Task 2.
+
+// Task 3.
 .cards {
   display: flex;
   justify-content: space-around;
   align-items: center;
   margin: 0 auto;
 }
-// Task 3.
-// Your CSS code here (instead this comment)
 // End of Task 3.
 
 // Task 4.
-// Your CSS code here (instead this comment)
+h2.title {
+  display: inline-block;
+  border-left: 4px solid #c00;
+  padding-left: 8px;
+}
 // End of Task 4.
 
 // Task 5.
