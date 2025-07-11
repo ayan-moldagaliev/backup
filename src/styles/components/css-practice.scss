@@ -24,7 +24,26 @@ h2.title {
 // End of Task 4.
 
 // Task 5.
-// Your CSS code here (instead this comment)
+.search {
+  &-form {
+    position: relative;
+    input {
+      padding-left: 30px;
+    }
+    input:focus {
+      outline: none;
+      box-shadow: 0 0 0 3px darken(#c00, 10%);
+    }
+  }
+  &-icon {
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+  }
+}
 // End of Task 5.
 
 // Task 6.

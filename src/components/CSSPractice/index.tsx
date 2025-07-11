@@ -1,3 +1,5 @@
+import SearchIcon from 'assets/icons/search.svg?react';
+
 const CSSPractice = () => (
   <div>
     {/* Task 2. */}
@@ -29,6 +31,7 @@ const CSSPractice = () => (
 
     {/* Task 5. */}
     <form className="search-form">
+      <SearchIcon className="search-icon" />
       <input placeholder="Поиск..." type="text" />
     </form>
 
