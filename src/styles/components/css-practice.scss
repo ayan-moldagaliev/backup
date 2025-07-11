@@ -47,7 +47,26 @@ h2.title {
 // End of Task 5.
 
 // Task 6.
-// Your CSS code here (instead this comment)
+@import "../../styles/settings/variables";
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+
+  .item {
+    justify-self: center;
+  }
+
+  @media (min-width: $screen-sm-min) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: 1024px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+}
 // End of Task 6.
 
 // Task 7.
