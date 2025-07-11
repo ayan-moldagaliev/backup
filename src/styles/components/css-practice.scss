@@ -5,7 +5,12 @@
   font-weight: bold;
 }
 // End of Task 2.
-
+.cards {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0 auto;
+}
 // Task 3.
 // Your CSS code here (instead this comment)
 // End of Task 3.
