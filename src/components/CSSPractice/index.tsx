@@ -1,3 +1,5 @@
+import SearchIcon from 'assets/icons/search.svg?react';
+
 const CSSPractice = () => (
   <div>
     {/* Task 2. */}
@@ -29,6 +31,7 @@ const CSSPractice = () => (
 
     {/* Task 5. */}
     <form className="search-form">
+      <SearchIcon className="search-icon" />
       <input placeholder="Поиск..." type="text" />
     </form>
 
@@ -73,7 +76,58 @@ const CSSPractice = () => (
     {/* Task 12. */}
     <section className="content">
       <h2 className="section-title">Раздел</h2>
-      <div className="text-block">...</div>
+      <div className="text-block">
+        <div>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dicta dolor eum molestias repudiandae! A autem
+          commodi cum, distinctio eligendi, eos fugit iste minima modi, nam nesciunt perspiciatis quam reiciendis
+          similique?
+        </div>
+        <div>
+          Aliquid amet aspernatur commodi consectetur distinctio dolorem dolores ducimus eaque esse exercitationem
+          expedita iure laborum nemo nihil, odit officiis pariatur, quae quas sed sunt suscipit tempora voluptatum.
+          Assumenda, pariatur, quae.
+        </div>
+        <div>
+          Ab adipisci animi autem distinctio eius eligendi exercitationem hic, modi odit perspiciatis praesentium
+          quis totam vel velit vitae. Animi delectus dolores eos eveniet ipsam qui quia, sequi soluta tempora
+          voluptate.
+        </div>
+        <div>
+          Ducimus eaque eum explicabo, iure laborum praesentium sapiente sint voluptates! Atque culpa dignissimos
+          laborum molestiae molestias rem, suscipit vero! Ad dolore eos laboriosam magnam modi quibusdam quo totam
+          unde voluptatum?
+        </div>
+        <div>
+          Ab ad animi corporis distinctio doloremque doloribus ducimus et fuga impedit magnam minus modi nam odio,
+          optio quidem reiciendis sunt suscipit tempora tenetur voluptates. Deleniti ea ipsam officia totam
+          voluptatem?
+        </div>
+        <div>
+          Illum ipsum numquam sed suscipit. Ab cumque cupiditate et fuga perferendis voluptatibus. Alias dolore,
+          doloremque ea eveniet itaque labore libero magnam mollitia recusandae repellat rerum totam! Aliquam
+          dolorem expedita quia.
+        </div>
+        <div>
+          Ab accusantium autem exercitationem id minima quae quidem voluptate. Animi culpa ex necessitatibus neque
+          provident quaerat quas quibusdam quis sequi suscipit tenetur, totam vel voluptatibus! Magnam nostrum
+          numquam rem veritatis.
+        </div>
+        <div>
+          A nam quidem rerum similique tempore! Consectetur doloribus, earum est ex id molestias tempore tenetur
+          voluptates? Corporis fugiat magnam quas quis repellat? Corporis cum doloremque eaque expedita quod
+          tempore, tenetur.
+        </div>
+        <div>
+          Cupiditate debitis dignissimos dolor doloribus est illum impedit laborum libero, magnam minima neque nisi
+          non officiis pariatur perspiciatis possimus quas quibusdam repellendus sapiente sit temporibus veniam
+          veritatis vitae! Officia, quia.
+        </div>
+        <div>
+          Adipisci aliquid aperiam at cumque dolorum eligendi eos eum fuga incidunt ipsa nobis, quidem quos totam,
+          ut vel! Architecto beatae consequatur cumque laborum libero maiores praesentium quod sapiente tempore
+          voluptatum!
+        </div>
+      </div>
     </section>
 
     {/* Task 13. */}

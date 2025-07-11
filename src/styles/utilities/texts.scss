@@ -1,0 +1,11 @@
+$colors: (
+        primary: #3498db,
+        danger: #e74c3c,
+        success: #2ecc71
+);
+
+@each $name, $color in $colors {
+  .text-#{$name} {
+    color: $color;
+  }
+}

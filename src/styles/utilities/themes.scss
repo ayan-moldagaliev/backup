@@ -1,0 +1,37 @@
+@import "../settings/colors";
+$theme: light !default;
+
+body[data-theme='light'] {
+  background-color: $c-white;
+  color: $c-black;
+
+  .app .card {
+    background-color: $c-primary;
+    color: $c-white;
+    border: 1px solid darken($c-card-bg, 10%);
+  }
+}
+
+body[data-theme='dark'] {
+  background-color: $c-black;
+  color: $c-white;
+
+  .content .section-title {
+    background-color: $c-primary;
+  }
+
+  .app .card {
+    background-color: $c-promo;
+    color: $c-black;
+    border: 1px solid darken($c-primary, 10%);
+  }
+
+  .app .grid div, .getCols div {
+    color: $c-white;
+    border-color: $c-white;
+  }
+
+  .fade-in {
+    background-color: $c-primary;
+  }
+}

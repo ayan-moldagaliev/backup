@@ -1,75 +1,374 @@
 // Task 2.
-// Your CSS code here (instead this comment)
+.article a {
+  color: darkred;
+  text-decoration: underline;
+  font-weight: bold;
+}
 // End of Task 2.
 
 // Task 3.
-// Your CSS code here (instead this comment)
+.cards {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0 auto;
+}
 // End of Task 3.
 
 // Task 4.
-// Your CSS code here (instead this comment)
+h2.title {
+  display: inline-block;
+  border-left: 4px solid #c00;
+  padding-left: 8px;
+}
 // End of Task 4.
 
 // Task 5.
-// Your CSS code here (instead this comment)
+.search {
+  &-form {
+    position: relative;
+    input {
+      padding-left: 30px;
+    }
+    input:focus {
+      outline: none;
+      box-shadow: 0 0 0 3px darken(#c00, 10%);
+    }
+  }
+  &-icon {
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-50%);
+  }
+}
 // End of Task 5.
 
 // Task 6.
-// Your CSS code here (instead this comment)
+@import "src/styles/settings/variables";
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+
+  .item {
+    justify-self: center;
+  }
+
+  @media (min-width: $screen-sm-min) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (min-width: 1024px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+}
 // End of Task 6.
 
 // Task 7.
-// Your CSS code here (instead this comment)
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 64px;
+  height: 32px;
+  background-color: transparent;
+  box-shadow: 0 0 5px 0 darken(#c00, 10%);
+  border: 1px solid #c00;
+  border-radius: 32px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  input {
+    width: 0;
+    height: 0;
+  }
+
+  &:has(input:checked) {
+    background-color: #c00;
+  }
+
+  input:checked + .slider {
+    background-color: #fff;
+    left: 32px;
+  }
+
+  .slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 30px;
+    height: 30px;
+    background-color: #c00;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+  }
+}
 // End of Task 7.
 
 // Task 8.
-// Your CSS code here (instead this comment)
+.text-content {
+  p:not(.highlight) {
+    color: #666;
+  }
+}
 // End of Task 8.
 
 // Task 9.
-// Your CSS code here (instead this comment)
+.box {
+  display: table-cell;
+  width: 300px;
+  height: 200px;
+  text-align: center;
+  vertical-align: middle;
+}
 // End of Task 9.
 
 // Task 10.
-// Your CSS code here (instead this comment)
+.product-card {
+  &.card-active {
+    background-color: #5ac15a;
+    text-decoration: underline;
+  }
+
+  &.card-disabled {
+    color: #999;
+    pointer-events: none;
+    cursor: not-allowed;
+  }
+}
 // End of Task 10.
 
 // Task 11.
-// Your CSS code here (instead this comment)
+.checkbox {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  font-family: sans-serif;
+  user-select: none;
+
+  input {
+    display: none;
+
+    &:checked + .checkmark::after {
+      transform: rotate(45deg) scale(1);
+      opacity: 1;
+    }
+  }
+
+  .checkmark {
+    width: 24px;
+    height: 24px;
+    position: relative;
+    display: inline-block;
+    margin-right: 10px;
+    border-radius: 4px;
+    background-color: #fff;
+    border: 3px solid transparent;
+    background-clip: padding-box;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: -3px;
+      left: -3px;
+      right: -3px;
+      bottom: -3px;
+      z-index: -1;
+      border-radius: 6px;
+      background: linear-gradient(45deg, #6a11cb, #2575fc);
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 2px;
+      width: 6px;
+      height: 12px;
+      border: solid #2575fc;
+      border-width: 0 3px 3px 0;
+      transform: rotate(45deg) scale(0);
+      opacity: 0;
+      transition: all 0.3s ease;
+    }
+  }
+}
 // End of Task 11.
 
 // Task 12.
-// Your CSS code here (instead this comment)
+.content {
+  height: 300px;
+  overflow-y: scroll;
+  .section-title {
+    position: sticky;
+    top: 0;
+    margin-top: 50px;
+    background-color: #fff;
+  }
+}
 // End of Task 12.
 
 // Task 13.
-// Your CSS code here (instead this comment)
+@import "../settings/colors";
+.scalable-product-card {
+  padding: 16px;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transform: translateY(0) scale(1);
+  cursor: pointer;
+  &:hover {
+    transform: translateY(-8px) scale(1.1);
+    box-shadow: 0 12px 24px darken($c-black, 20%);
+  }
+}
 // End of Task 13.
 
 // Task 14.
-// Your CSS code here (instead this comment)
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  a {
+    display: block;
+  }
+
+  @media (min-width: $screen-sm-min) {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+    a {
+      display: initial;
+    }
+  }
+}
 // End of Task 14.
 
 // Task 15.
-// Your CSS code here (instead this comment)
+.document {
+  @media print {
+    background-image:
+      linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}
 // End of Task 15.
 
 // Task 16.
-// Your CSS code here (instead this comment)
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+}
 // End of Task 16.
 
 // Task 17.
-// Your CSS code here (instead this comment)
+.media {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+
+  iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+}
 // End of Task 17.
 
 // Task 18.
-// Your CSS code here (instead this comment)
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fade-in-up 1s ease forwards;
+  animation-delay: 2s;
+
+  &:hover {
+    animation: fade-in-up-hover 0.5s ease forwards;
+    background-color: #e0f7fa;
+  }
+}
+
+@keyframes fade-in-up {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-up-hover {
+  from {
+    opacity: 0.8;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 // End of Task 18.
 
 // Task 19.
-// Your CSS code here (instead this comment)
+.text-row {
+  p, h2 {
+    display: inline-block;
+    vertical-align: baseline;
+  }
+}
 // End of Task 19.
 
 // Task 20.
-// Your CSS code here (instead this comment)
+.ripple-btn {
+  position: relative;
+  overflow: hidden;
+  padding: 12px 24px;
+  font-size: 16px;
+  color: white;
+  background-color: #6200ea;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    opacity: 1;
+    pointer-events: none;
+    transition: none;
+  }
+
+  &:active::after {
+    animation: ripple 0.6s ease-out forwards;
+  }
+}
+
+@keyframes ripple {
+  to {
+    transform: translate(-50%, -50%) scale(4);
+    opacity: 0;
+  }
+}
+
+
 // End of Task 20.

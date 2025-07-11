@@ -1,0 +1,50 @@
+@import "src/styles/settings/variables";
+@import "src/styles/settings/colors";
+@import "src/styles/tools/mixins";
+
+.app .card {
+  width: 300px;
+  height: auto;
+  background-color: $c-primary;
+  border-radius: 10px;
+  box-shadow: 0 0 10px 7px lighten($c-primary, 10%);
+  cursor: pointer;
+  margin: 10px;
+  padding: 10px;
+
+  h2.title {
+    text-align: center;
+    font-size: 16px;
+    padding: 0;
+    border: none;
+  }
+
+  .description {
+    font-size: 18px;
+  }
+
+  &-btn {
+    @include button-style($c-card-bg, $c-red, $pd-y:1rem, $pd-x:2rem);
+  }
+
+  @media (min-width: $screen-sm-min) {
+    h2.title {
+      font-size: 20px;
+    }
+    .description {
+      font-size: 16px;
+    }
+  }
+}
+
+@import "src/styles/tools/functions";
+.text {
+  font-size: px-to-rem(24);
+}
+
+.getCols {
+  width: 1024px;
+  display: grid;
+  grid-template-columns: repeat(get-columns(1024px), 1fr);
+  gap: 1rem;
+}
