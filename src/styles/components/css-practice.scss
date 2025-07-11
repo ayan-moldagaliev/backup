@@ -47,7 +47,7 @@ h2.title {
 // End of Task 5.
 
 // Task 6.
-@import "../../styles/settings/variables";
+@import "src/styles/settings/variables";
 
 .grid {
   display: grid;
@@ -70,7 +70,43 @@ h2.title {
 // End of Task 6.
 
 // Task 7.
-// Your CSS code here (instead this comment)
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 64px;
+  height: 32px;
+  background-color: transparent;
+  box-shadow: 0 0 5px 0 darken(#c00, 10%);
+  border: 1px solid #c00;
+  border-radius: 32px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  input {
+    width: 0;
+    height: 0;
+  }
+
+  &:has(input:checked) {
+    background-color: #c00;
+  }
+
+  input:checked + .slider {
+    background-color: #fff;
+    left: 32px;
+  }
+
+  .slider {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 30px;
+    height: 30px;
+    background-color: #c00;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+  }
+}
 // End of Task 7.
 
 // Task 8.
