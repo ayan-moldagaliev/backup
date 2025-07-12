@@ -200,7 +200,16 @@ h2.title {
 // End of Task 11.
 
 // Task 12.
-// Your CSS code here (instead this comment)
+.content {
+  height: 300px;
+  overflow-y: scroll;
+  .section-title {
+    position: sticky;
+    top: 0;
+    margin-top: 50px;
+    background-color: #fff;
+  }
+}
 // End of Task 12.
 
 // Task 13.
