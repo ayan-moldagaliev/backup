@@ -143,7 +143,60 @@ h2.title {
 // End of Task 10.
 
 // Task 11.
-// Your CSS code here (instead this comment)
+.checkbox {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  font-family: sans-serif;
+  user-select: none;
+
+  input {
+    display: none;
+
+    &:checked + .checkmark::after {
+      transform: rotate(45deg) scale(1);
+      opacity: 1;
+    }
+  }
+
+  .checkmark {
+    width: 24px;
+    height: 24px;
+    position: relative;
+    display: inline-block;
+    margin-right: 10px;
+    border-radius: 4px;
+    background-color: #fff;
+    border: 3px solid transparent;
+    background-clip: padding-box;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: -3px;
+      left: -3px;
+      right: -3px;
+      bottom: -3px;
+      z-index: -1;
+      border-radius: 6px;
+      background: linear-gradient(45deg, #6a11cb, #2575fc);
+    }
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 6px;
+      top: 2px;
+      width: 6px;
+      height: 12px;
+      border: solid #2575fc;
+      border-width: 0 3px 3px 0;
+      transform: rotate(45deg) scale(0);
+      opacity: 0;
+      transition: all 0.3s ease;
+    }
+  }
+}
 // End of Task 11.
 
 // Task 12.
