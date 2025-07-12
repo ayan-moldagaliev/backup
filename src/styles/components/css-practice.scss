@@ -260,7 +260,17 @@ h2.title {
 // End of Task 15.
 
 // Task 16.
-// Your CSS code here (instead this comment)
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+}
 // End of Task 16.
 
 // Task 17.
