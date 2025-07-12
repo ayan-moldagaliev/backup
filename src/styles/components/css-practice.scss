@@ -213,7 +213,17 @@ h2.title {
 // End of Task 12.
 
 // Task 13.
-// Your CSS code here (instead this comment)
+.scalable-product-card {
+  padding: 16px;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transform: translateY(0) scale(1);
+  cursor: pointer;
+  &:hover {
+    transform: translateY(-8px) scale(1.1);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+  }
+}
 // End of Task 13.
 
 // Task 14.
