@@ -118,7 +118,13 @@ h2.title {
 // End of Task 8.
 
 // Task 9.
-// Your CSS code here (instead this comment)
+.box {
+  display: table-cell;
+  width: 300px;
+  height: 200px;
+  text-align: center;
+  vertical-align: middle;
+}
 // End of Task 9.
 
 // Task 10.
