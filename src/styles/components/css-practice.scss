@@ -322,7 +322,12 @@ h2.title {
 // End of Task 18.
 
 // Task 19.
-// Your CSS code here (instead this comment)
+.text-row {
+  p, h2 {
+    display: inline-block;
+    vertical-align: baseline;
+  }
+}
 // End of Task 19.
 
 // Task 20.
