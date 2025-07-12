@@ -289,7 +289,36 @@ h2.title {
 // End of Task 17.
 
 // Task 18.
-// Your CSS code here (instead this comment)
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fade-in-up 1s ease forwards;
+  animation-delay: 2s;
+
+  &:hover {
+    animation: fade-in-up-hover 0.5s ease forwards;
+    background-color: #e0f7fa;
+  }
+}
+
+@keyframes fade-in-up {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in-up-hover {
+  from {
+    opacity: 0.8;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
 // End of Task 18.
 
 // Task 19.
