@@ -249,7 +249,14 @@ h2.title {
 // End of Task 14.
 
 // Task 15.
-// Your CSS code here (instead this comment)
+.document {
+  @media print {
+    background-image:
+      linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}
 // End of Task 15.
 
 // Task 16.
