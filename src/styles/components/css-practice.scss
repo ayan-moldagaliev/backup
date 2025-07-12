@@ -227,7 +227,25 @@ h2.title {
 // End of Task 13.
 
 // Task 14.
-// Your CSS code here (instead this comment)
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+
+  a {
+    display: block;
+  }
+
+  @media (min-width: $screen-sm-min) {
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+
+    a {
+      display: initial;
+    }
+  }
+}
 // End of Task 14.
 
 // Task 15.
