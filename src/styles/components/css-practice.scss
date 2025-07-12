@@ -110,7 +110,11 @@ h2.title {
 // End of Task 7.
 
 // Task 8.
-// Your CSS code here (instead this comment)
+.text-content {
+  p:not(.highlight) {
+    color: #666;
+  }
+}
 // End of Task 8.
 
 // Task 9.
