@@ -128,7 +128,18 @@ h2.title {
 // End of Task 9.
 
 // Task 10.
-// Your CSS code here (instead this comment)
+.product-card {
+  &.card-active {
+    background-color: #5ac15a;
+    text-decoration: underline;
+  }
+
+  &.card-disabled {
+    color: #999;
+    pointer-events: none;
+    cursor: not-allowed;
+  }
+}
 // End of Task 10.
 
 // Task 11.
