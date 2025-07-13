@@ -1,0 +1,36 @@
+@import "src/styles/settings/variables";
+@import "src/styles/settings/colors";
+@import "src/styles/tools/mixins";
+
+.app .card {
+  width: 300px;
+  height: auto;
+  background-color: #5ac15a;
+  border-radius: 10px;
+  box-shadow: 0 0 10px 7px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  margin: 10px;
+  padding: 10px;
+
+  .title {
+    text-align: center;
+    font-size: 16px;
+  }
+
+  .description {
+    font-size: 18px;
+  }
+
+  &-btn {
+    @include button-style($c-card-bg, $c-red, $pd-1:10px, $pd-2:20px);
+  }
+
+  @media (min-width: $screen-sm-min) {
+    .title {
+      font-size: 20px;
+    }
+    .description {
+      font-size: 16px;
+    }
+  }
+}

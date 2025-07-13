@@ -1,0 +1,13 @@
+.app .grid {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 10px;
+  gap: 0;
+  @for $i from 1 through 12 {
+    .col-#{$i} {
+      flex-basis: calc(100% / 12) * $i;
+      height: 10px;
+      border: 1px solid #000;
+    }
+  }
+}

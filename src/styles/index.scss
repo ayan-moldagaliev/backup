@@ -4,7 +4,8 @@
 @import "settings/variables";
 
 // mixins
-// your files here
+@import "tools/mixins";
+@import "tools/functions";
 
 // generic
 @import "generic/base";
@@ -16,4 +17,11 @@
 // components
 @import "components/animations";
 @import "components/css-practice";
-// your files here
+@import "components/cards";
+
+//utilities
+@import "utilities/spacing";
+@import "utilities/themes";
+@import "utilities/backgrounds";
+@import "utilities/texts";
+@import "utilities/list-styles";

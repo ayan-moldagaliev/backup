@@ -1,0 +1,6 @@
+@import "src/styles/settings/colors";
+@for $i from 1 through 5 {
+  .bg-#{$i} {
+    background: lighten($c-primary, $i * 5%);
+  }
+}

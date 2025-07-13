@@ -1,0 +1,23 @@
+$theme: light !default;
+
+body[data-theme='light'] {
+  background-color: #fff;
+  color: #000;
+
+  .app .card {
+    background-color: #f9f9f9;
+    color: #222;
+    border: 1px solid #ddd;
+  }
+}
+
+body[data-theme='dark'] {
+  background-color: #121212;
+  color: #fff;
+
+  .app .card {
+    background-color: #1e1e1e;
+    color: #f0f0f0;
+    border: 1px solid #333;
+  }
+}
