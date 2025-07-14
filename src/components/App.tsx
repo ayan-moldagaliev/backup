@@ -5,6 +5,8 @@ import AnimationPractice from 'components/AnimationPractice';
 import CSSPractice from 'components/CSSPractice';
 import SCSSPractice from 'components/SCSSPractice';
 
+// lets add some comment
+
 const App: FC = () => (
   <>
     <CSSPractice />
