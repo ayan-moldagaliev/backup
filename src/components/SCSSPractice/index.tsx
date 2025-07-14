@@ -29,7 +29,7 @@ const SCSSPractice = () => {
       </div>
 
       <div className="card">
-        <h3 className="title">My title</h3>
+        <h2 className="title">My title</h2>
         <p className="description">Lorem ipsum dolor sit reiciendis repudiandae veritatis voluptates voluptatibus voluptatum?</p>
         <button className="card-btn">Buy</button>
       </div>
@@ -39,11 +39,50 @@ const SCSSPractice = () => {
         <span className="slider" />
       </label>
 
-      {/* Task 26. */}
-      {/* Task 27. */}
-      {/* Task 28. */}
-      {/* Task 29. */}
-      {/* Task 30. */}
+      <p className="text">Lorem ipsum dolor sit amet, consectetur adipisicing  derit sed tempore vitae?</p>
+
+      <div className="bg-1">BG1</div>
+      <div className="bg-2">BG2</div>
+      <div className="bg-3">BG3</div>
+      <div className="bg-4">BG4</div>
+      <div className="bg-5">BG5</div>
+
+      <p className="text-primary">Lorem ipsum dolor sit amet, consectetur adipisicing  derit sed tempore vitae?</p>
+      <p className="text-danger">Lorem ipsum dolor sit amet, consectetur adipisicing  derit sed tempore vitae?</p>
+      <p className="text-success">Lorem ipsum dolor sit amet, consectetur adipisicing  derit sed tempore vitae?</p>
+
+      <ul>
+        <li>
+          Первый уровень
+          <ul>
+            <li>
+              Второй уровень
+              <ul>
+                <li>Третий уровень</li>
+              </ul>
+            </li>
+          </ul>
+        </li>
+      </ul>
+
+      <div className="getCols=">
+        <div className="cols-1">col-1</div>
+        <div className="cols-2">
+          <div className="cols-1">col-2</div>
+          <div className="cols-1">col-2</div>
+        </div>
+        <div className="cols-3">
+          <div className="cols-1">col-3</div>
+          <div className="cols-1">col-3</div>
+          <div className="cols-1">col-3</div>
+        </div>
+        <div className="cols-4">
+          <div className="cols-1">col-4</div>
+          <div className="cols-1">col-4</div>
+          <div className="cols-1">col-4</div>
+          <div className="cols-1">col-4</div>
+        </div>
+      </div>
     </div>
   );
 };

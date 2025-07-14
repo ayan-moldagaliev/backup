@@ -12,9 +12,11 @@
   margin: 10px;
   padding: 10px;
 
-  .title {
+  h2.title {
     text-align: center;
     font-size: 16px;
+    padding: 0;
+    border: none;
   }
 
   .description {
@@ -26,11 +28,22 @@
   }
 
   @media (min-width: $screen-sm-min) {
-    .title {
+    .app h2.title {
       font-size: 20px;
     }
     .description {
       font-size: 16px;
     }
   }
+}
+
+@import "src/styles/tools/functions";
+.text {
+  font-size: px-to-rem(24px);
+}
+
+.getCols {
+  display: grid;
+  grid-template-columns: repeat(get-columns($screen-sm-min), 1fr);
+  gap: 1rem;
 }

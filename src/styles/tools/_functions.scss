@@ -18,6 +18,8 @@
 
 @for $i from 1 through 4 {
   .cols-#{$i} {
+    display: grid;
     grid-template-columns: repeat(#{$i}, 1fr);
+    border: 1px solid #000;
   }
 }
