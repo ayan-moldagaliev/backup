@@ -1,7 +1,7 @@
 @import "src/styles/settings/variables";
 
 @function px-to-rem($px) {
-  @return calc($px / 16) / 1px  * 1rem;
+  @return $px / 16px  * 1rem;
 }
 
 @function get-columns($width) {
