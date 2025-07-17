@@ -1,0 +1,58 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  grid-auto-rows: 100px;
+  grid-auto-flow: dense;
+  gap: 5px;
+  padding: 5px;
+  .item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: blue;
+    color: black;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 14px;
+    &-width {
+      grid-column: span 2;
+    }
+    &-width-3 {
+      grid-column: span 3;
+    }
+    &-height {
+      grid-row: span 2;
+    }
+    &-height-3 {
+      grid-row: span 3;
+    }
+  }
+}
+
+$item-colors: (
+  #FF6B6B, // 1 - Red-ish
+  #FFD93D, // 2 - Yellow
+  #6BCB77, // 3 - Green
+  #4D96FF, // 4 - Blue
+  #843B62, // 5 - Purple
+  #F79D65, // 6 - Orange
+  #FF5D8F, // 7 - Pink
+  #008080, // 8 - Teal
+  #B2DBBF, // 9 - Mint
+  #D81159, // 10 - Crimson
+  #8F2D56, // 11 - Dark Pink
+  #218380, // 12 - Dark Teal
+  #FBB13C, // 13 - Gold
+  #3F72AF, // 14 - Medium Blue
+  #F7786B, // 15 - Coral
+  #2F5061, // 16 - Dark Slate
+  #FF9F1C, // 17 - Orange-Yellow
+  #33658A, // 18 - Steel Blue
+  #86BBD8  // 19 - Light Blue
+);
+
+@for $i from 1 through 19 {
+  .item:nth-child(#{$i}) {
+    background: nth($item-colors, $i);
+  }
+}
