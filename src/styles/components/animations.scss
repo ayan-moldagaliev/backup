@@ -1,0 +1,301 @@
+// Task 1.
+.smooth-text {
+  animation: opacity 2s ease-in-out;
+  margin-bottom: 50px;
+}
+@keyframes opacity {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+// End of Task 1.
+
+// Task 2.
+.pulse-button {
+  animation: pulse 1.5s ease-in-out infinite alternate;
+  margin-bottom: 50px;
+}
+
+@keyframes pulse {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.2);
+  }
+}
+// End of Task 2.
+
+// Task 3.
+body {
+  overflow-x: hidden;
+}
+.carousel {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  animation: slide 10s linear infinite;
+  padding: 10px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  &-item {
+    min-width: 250px;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 10px;
+  }
+  &-item-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  margin-bottom: 50px;
+}
+
+@keyframes slide {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-80%);
+  }
+}
+// End of Task 3.
+
+// Task 4.
+.pulse-button {
+  transition: background-color .5s ease-in-out;
+  &:hover {
+    background-color: #530d0d;
+  }
+}
+// End of Task 4.
+
+// Task 5.
+.rotate {
+  width: 100px;
+  height: 100px;
+  background: #530d0d;
+  color: #ffffff;
+  transition: transform .5s ease-in-out;
+  &:hover {
+    transform: rotate(45deg);
+  }
+
+  margin-bottom: 50px;
+}
+// End of Task 5.
+
+// Task 6.
+.blinking-text {
+  animation: blink .5s linear infinite;
+  margin-bottom: 50px;
+}
+
+@keyframes blink {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+// End of Task 6.
+
+// Task 7.
+.carousel-item {
+  transition: transform .5s ease-out;
+  &:hover {
+    transform: translateY(-10px);
+  }
+}
+// End of Task 7.
+
+// Task 8.
+.fall {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #ac1f1f;
+  animation: fall 2s cubic-bezier(0.28, 0.84, 0.42, 1) infinite;
+  margin: 0 0 50px 200px;
+}
+
+@keyframes fall {
+  0% {
+    top: 0;
+  }
+  30% {
+    top: 300px;
+  }
+  50% {
+    top: 250px;
+  }
+  70% {
+    top: 300px;
+  }
+  85% {
+    top: 270px;
+  }
+  100% {
+    top: 300px;
+  }
+}
+// End of Task 8.
+
+// Task 9.
+.menu-container {
+  position: relative;
+  .menu-list {
+    position: absolute;
+    top: -100px;
+    left: 100px;
+    transition: top .5s linear;
+    display: flex;
+    visibility: hidden;
+    gap: 1rem;
+  }
+
+  margin-bottom: 50px;
+}
+
+.menu-list.down {
+  visibility: visible;
+  top: 0;
+}
+// End of Task 9.
+
+// Task 10.
+.scalable {
+  transition: transform .5s ease-out;
+  &:hover {
+    transform: scale(1.1);
+  }
+
+  margin-bottom: 50px;
+}
+// End of Task 10.
+
+// Task 11.
+.loader {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 5px solid #530d0d;
+  border-top-color: transparent;
+  background-color: transparent;
+  animation: loader 1s linear infinite;
+  margin-bottom: 50px;
+}
+@keyframes loader {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+// End of Task 11.
+
+// Task 12.
+.gradient-text {
+  animation: gradient-text 2s linear infinite alternate;
+  margin-bottom: 50px;
+}
+@keyframes gradient-text {
+  0% {
+    background: linear-gradient(to bottom, #bc2424, #336834);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+  }
+  25% {
+    background: linear-gradient(to bottom, #1ba11d, #7e1616);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+  }
+  50% {
+    background: linear-gradient(to bottom, #5dcd5f, #cf1c1c);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+  }
+  100% {
+    background: linear-gradient(to bottom, #bc2424, #336834);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+  }
+}
+// End of Task 12.
+
+// Task 13.
+.menu-button {
+  border: 1px solid #000000;
+  transition: border-width .5s ease-out;
+  &:hover {
+    border-width: 10px;
+  }
+
+  margin-bottom: 50px;
+}
+// End of Task 13.
+
+// Task 14.
+@mixin button-style {
+  box-shadow: 0 0 10px #000000;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: box-shadow .5s ease-out;
+  color: #333;
+  animation: button-animation 1s linear infinite alternate;
+}
+@keyframes button-animation {
+  from {
+    color: #333;
+  }
+  to {
+    color: #000;
+  }
+}
+
+.animated-button {
+  @include button-style;
+  &:hover {
+    box-shadow: 0 0 20px #000000;
+  }
+}
+// End of Task 14.
+
+// Task 15.
+.jump {
+  position: absolute;
+  animation: jump 2s ease-in-out both 1 1s;
+}
+
+@keyframes jump {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-100px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+// End of Task 15.
