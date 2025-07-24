@@ -1,0 +1,12 @@
+.desktop-text {
+  @media screen and (max-width: $screen-xs-max) {
+    display: none;
+  }
+}
+
+.mobile-text {
+  display: none;
+  @media screen and (max-width: $screen-xs-max) {
+    display: block;
+  }
+}

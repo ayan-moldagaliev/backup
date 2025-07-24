@@ -1,0 +1,221 @@
+.menu-burger.open {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+
+  span:last-child {
+    display: none;
+  }
+
+  span:nth-child(1) {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: rotate(45deg) translate(0, -50%);
+  }
+
+  span:nth-child(2) {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    transform: rotate(-45deg) translate(0, -50%);
+  }
+}
+
+.mobile-menu {
+  display: none;
+
+  &.open {
+    position: fixed;
+    top: 50px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 100;
+    width: 100vw;
+    background-color: #F1F5FF;
+    padding: 35px 15px 0;
+    display: block;
+    overflow-y: auto;
+
+    @media screen and (min-width: $screen-xs-max) {
+      display: none;
+    }
+
+    .mobile-menu__container {
+      padding: 0;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .mobile-menu__nav {
+      .mobile-menu__list {
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+        padding-left: 0;
+        margin: 0;
+        list-style: none;
+
+        .mobile-menu__item {
+          position: relative;
+
+          .mobile-menu__link {
+            font-weight: 600;
+            font-size: 24px;
+            line-height: 1;
+            color: $c-title-color;
+            text-decoration: none;
+          }
+
+          .arrow {
+            position: absolute;
+            top: 50%;
+            right: 0;
+            background: transparent;
+            border: none;
+            transform: translateY(-50%);
+            cursor: pointer;
+
+            svg {
+              width: 16px;
+              height: 16px;
+            }
+          }
+        }
+      }
+    }
+
+    .breadcrumbs {
+      .container {
+        padding: 0;
+      }
+      &-list {
+        margin-top: 55px;
+        justify-content: flex-start;
+        display: flex;
+        gap: 8px;
+        list-style: none;
+        padding-left: 0;
+      }
+    }
+
+    .contacts-info {
+      margin-top: 55px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      align-items: center;
+
+      @media screen and (max-width: $screen-xs-max) {
+        flex-direction: row;
+      }
+
+      > div {
+        display: flex;
+        flex-direction: column;
+
+        .contacts-phone {
+          font-weight: 600;
+          font-size: 24px;
+          line-height: 1;
+          color: $c-title-color;
+          text-decoration: none;
+        }
+
+        .contacts-time {
+          font-size: 14px;
+          color: $c-footer-text;
+          margin-top: 5px;
+        }
+      }
+
+      .btn-lang {
+        background: transparent;
+        border: 1px solid $c-promo-bg;
+        border-radius: 6px;
+        padding: 6px 16px;
+        font-weight: 600;
+        font-size: 14px;
+        cursor: pointer;
+        color: $c-promo-bg;
+      }
+    }
+
+    hr {
+      margin-top: 35px;
+      height: 2px;
+      background-color: rgba($c-title-color, 0.6);
+      border: none;
+      width: 100%;
+    }
+
+    .mobile-menu__footer {
+      margin-top: 30px;
+
+      .mobile-menu__whatsapp {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 600;
+        font-size: 22px;
+        line-height: 1;
+        color: $c-title-color;
+        text-decoration: none;
+        margin-bottom: 20px;
+
+        svg {
+          width: 30px;
+          height: 30px;
+          fill: $c-title-color;
+        }
+      }
+
+      .mobile-menu__wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .mobile-menu__links {
+          display: flex;
+          gap: 10px;
+          width: 200px;
+
+          li {
+            list-style: none;
+          }
+
+          img {
+            max-height: 40px;
+            object-fit: contain;
+          }
+        }
+
+        .socials {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+
+          .social-item {
+            width: 30px;
+            height: 30px;
+
+            a {
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              width: 100%;
+              height: 100%;
+              color: $c-social-link;
+
+              svg {
+                fill: $c-social-link;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

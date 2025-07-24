@@ -1,0 +1,191 @@
+.footer {
+  padding: 0 0 50px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    padding: 0;
+  }
+
+  .wrapper:not(.contacts .wrapper) {
+    background-color: $c-card-bg;
+    border-radius: 20px;
+    padding: 40px 50px;
+
+    @media screen and (max-width: $screen-md-max) {
+      padding: 25px 20px;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      border-top-left-radius: 0;
+      border-top-right-radius: 0;
+      padding: 20px;
+    }
+  }
+
+  &-wrapper {
+    @include flex(row, space-between, flex-start, $break: true, $wrap: wrap, $gap-y: 20px);
+
+    @media screen and (max-width: $screen-xs-max) {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+  }
+
+  &-list {
+    display: flex;
+    gap: 5px 20px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+
+    @media screen and (max-width: $screen-md-max) {
+      gap: 5px 10px;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+  }
+
+  &-link {
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 15.6px;
+    color: $c-footer-text;
+
+    @media screen and (max-width: $screen-md-max) {
+      font-size: 16px;
+      line-height: 13.6px;
+    }
+
+    @media screen and (max-width: $screen-sm-max) {
+      font-size: 14px;
+      line-height: 11.6px;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      font-size: 12px;
+      line-height: 9.6px;
+    }
+  }
+
+  &-copyright {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 18.75px;
+    letter-spacing: -0.12px;
+    color: $c-footer-text;
+
+    @media screen and (max-width: $screen-md-max) {
+      font-size: 13px;
+      line-height: 16px;
+    }
+
+    @media screen and (max-width: $screen-sm-max) {
+      font-size: 12px;
+      line-height: 14px;
+    }
+  }
+
+  .links {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    height: 50px;
+
+    @media screen and (max-width: $screen-sm-max) {
+      gap: 10px;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 40px;
+
+      &:first-child {
+        display: none;
+      }
+    }
+  }
+
+  .link {
+    width: 125px;
+    height: 40px;
+
+    @media screen and (max-width: $screen-md-max) {
+      width: 100px;
+      height: 30px;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      width: 150px;
+    }
+
+    @media screen and (min-width: $screen-xs-min) {
+      width: 125px;
+    }
+  }
+
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    @media screen and (max-width: $screen-xs-max) {
+      gap: 5px;
+    }
+
+    &-link {
+      font-weight: 400;
+      font-size: 20px;
+      line-height: 30px;
+      color: $c-title-color;
+      margin-bottom: 20px;
+
+      @media screen and (max-width: $screen-md-max) {
+        font-size: 18px;
+        line-height: 25px;
+        margin-bottom: 15px;
+      }
+
+      @media screen and (max-width: $screen-sm-max) {
+        font-size: 16px;
+        line-height: 22px;
+        margin-bottom: 10px;
+      }
+    }
+  }
+
+  .item {
+    width: 33.333%;
+
+    @media screen and (max-width: $screen-xs-max) {
+      width: 100%;
+    }
+
+    &-heading {
+      font-weight: 700;
+      font-size: 30px;
+      line-height: 36px;
+      color: $c-title-color;
+
+      @media screen and (max-width: $screen-md-max) {
+        font-size: 25px;
+        line-height: 27px;
+      }
+
+      @media screen and (max-width: $screen-sm-max) {
+        font-size: 22px;
+        line-height: 24px;
+      }
+    }
+  }
+
+  .item:nth-child(3) {
+    @media screen and (max-width: $screen-xs-max) {
+      order: 1;
+    }
+  }
+}

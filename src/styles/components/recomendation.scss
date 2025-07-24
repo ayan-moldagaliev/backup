@@ -1,0 +1,13 @@
+.recommendation {
+  .wrapper {
+    @include flex(row, space-between, center, wrap, $gap-x: 30px, $gap-y: 30px);
+
+    @media screen and (max-width: $screen-md-max) {
+      gap: 15px;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      gap: 10px;
+    }
+  }
+}

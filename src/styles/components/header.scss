@@ -1,0 +1,113 @@
+.header {
+  background-color: $c-card-bg;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+
+  .navigation {
+    @include flex(row, space-between, center, $break: false);
+    position: relative;
+    padding: 15px 0;
+  }
+
+  .menu {
+    @include flex(row, center, center, $gap-x: 25px, $break: false);
+    margin-left: 120px;
+
+    &-logo {
+      position: absolute;
+      top: 0;
+      left: 0;
+      background-color: $c-card-bg;
+      z-index: 10;
+
+      @media screen and (max-width: $screen-xs-max) {
+        left: 50%;
+        transform: translateX(-50%);
+        width: 100px;
+        height: 20px;
+      }
+    }
+
+    &-link {
+      font-size: 16px;
+      font-weight: 500;
+      color: $c-title-color;
+      transition: color, opacity 0.3s ease-in-out;
+
+      @media screen and (max-width: $screen-md-max) {
+        font-size: 14px;
+      }
+
+      @media screen and (max-width: $screen-sm-max) {
+        font-size: 1.25vw;
+      }
+
+      @media screen and (max-width: $screen-xs-max) {
+        display: none;
+      }
+    }
+
+    &-burger {
+      display: none;
+
+      @media screen and (max-width: $screen-xs-max) {
+        display: flex;
+        width: 30px;
+        height: 20px;
+        flex-direction: column;
+        justify-content: space-between;
+
+        span {
+          display: block;
+          width: 100%;
+          height: 2px;
+          background-color: $c-title-color;
+          transition: display, transform 0.3s ease-in-out;
+        }
+      }
+    }
+
+    @media screen and (max-width: $screen-md-max) {
+      gap: 10px;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      margin-left: 0;
+    }
+  }
+
+  .actions {
+    @include flex(row, center, center, $gap-x: 25px, $break: false);
+
+    .action-item {
+      font-size: 16px;
+      font-weight: 500;
+      color: $c-title-color;
+
+      @media screen and (max-width: $screen-md-max) {
+        font-size: 14px;
+      }
+
+      @media screen and (max-width: $screen-sm-max) {
+        font-size: 12px;
+      }
+
+      @media screen and (max-width: $screen-xs-max) {
+        display: none;
+      }
+
+      &:last-child {
+        @media screen and (max-width: $screen-xs-max) {
+          display: block;
+        }
+      }
+    }
+
+    @media screen and (max-width: $screen-md-max) {
+      gap: 10px;
+    }
+  }
+}

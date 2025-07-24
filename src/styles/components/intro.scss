@@ -1,0 +1,114 @@
+.intro {
+  position: relative;
+  top: 50px;
+  padding: 25px 0;
+  margin-bottom: 50px;
+  color: $c-body-bg;
+
+  .wrapper {
+    @include flex(row, space-between, center, $break: true);
+    position: relative;
+    background: linear-gradient(45deg, $c-promo-bg, darken($c-promo-bg, 10%));
+    border-radius: 20px;
+
+    @media screen and (max-width: $screen-md-max) {
+      justify-content: center;
+      padding: 0 20px;
+    }
+  }
+
+  &-content {
+    padding-left: 50px;
+
+    @media screen and (max-width: $screen-md-max) {
+      padding-left: 0;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      padding: 45px 0 0 0;
+      text-align: center;
+    }
+  }
+
+  &-title {
+    font-size: 60px;
+    font-weight: 800;
+    font-style: italic;
+    line-height: 100%;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+
+    @media screen and (max-width: $screen-md-max) {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    @media screen and (max-width: $screen-sm-max) {
+      max-width: 300px;
+      font-size: 30px;
+      margin: 0 0 10px 0;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      max-width: 100%;
+      font-size: 35px;
+      margin-bottom: 20px;
+    }
+  }
+
+  &-link {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    text-decoration: underline;
+    font-size: 15px;
+
+    @media screen and (max-width: $screen-xs-max) {
+      top: auto;
+      right: auto;
+      bottom: 20px;
+    }
+  }
+
+  &-description {
+    max-width: 500px;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -0.18px;
+    margin-bottom: 40px;
+
+    @media screen and (max-width: $screen-md-max) {
+      max-width: 400px;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    @media screen and (max-width: $screen-sm-max) {
+      max-width: 300px;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      max-width: 100%;
+    }
+  }
+
+  &-image {
+    max-width: 600px;
+    display: flex;
+    align-items: flex-end;
+
+    @media screen and (max-width: $screen-md-max) {
+      max-width: 500px;
+    }
+
+    @media screen and (max-width: $screen-sm-max) {
+      max-width: 400px;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      max-width: 600px;
+    }
+  }
+}

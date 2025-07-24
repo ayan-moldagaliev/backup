@@ -1,0 +1,55 @@
+.btn {
+  &-login {
+    @include use-button-style('login');
+
+    @media screen and (max-width: $screen-xs-max) {
+      @include button-styles(
+              $bgc: $c-card-bg,
+              $color: $c-title-color,
+              $pd-x: 12px,
+              $pd-y: 6px,
+              $fz: 12px
+      );
+    }
+  }
+
+  &-lang {
+    @include use-button-style('lang');
+
+    @media screen and (max-width: $screen-md-max) {
+      font-size: 14px;
+    }
+  }
+
+  &-primary {
+    @include use-button-style('primary');
+
+    @media screen and (max-width: $screen-md-max) {
+      padding: 15px 20px;
+      font-size: 14px;
+    }
+  }
+
+  &-secondary {
+    @include use-button-style('secondary');
+
+    @media screen and (max-width: $screen-md-max) {
+      padding: 15px 20px;
+      font-size: 14px;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      padding: 8px 16px;
+      font-size: 14px;
+    }
+  }
+
+  &-transparent {
+    @include use-button-style('transparent');
+  }
+
+  &-map {
+    display: flex;
+    gap: 10px;
+  }
+}

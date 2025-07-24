@@ -1,0 +1,170 @@
+@function getButtonStyles($type, $color: unset) {
+  @if $type == 'login' {
+    @return (
+            bgc: $c-promo-bg,
+            color: $c-card-bg,
+            pd-x: 20px,
+            pd-y: 8px,
+            border: none,
+            fz: 16px,
+            fw: 500,
+            brs: 5px
+    );
+  }
+
+  @else if $type == 'lang' {
+    @return (
+            bgc: $c-card-bg,
+            color: $c-promo-bg,
+            pd-x: 6px,
+            pd-y: 6px,
+            border: 1px solid $c-promo-bg,
+            fz: 13px,
+            fw: 500,
+            brs: 5px
+    );
+  }
+
+  @else if $type == 'primary' {
+    $bgc: if($color == unset, $c-promo-bg, $color);
+
+    @return (
+            bgc: $bgc,
+            color: $c-card-bg,
+            border: 1px solid $bgc,
+            pd-x: 30px,
+            pd-y: 15px,
+            fz: 20px,
+            fw: 500,
+            brs: 8px
+    );
+  }
+
+  @else if $type == 'secondary' {
+    $clr: if($color == unset, $c-promo-bg, $color);
+
+    @return (
+            bgc: $c-card-bg,
+            color: $clr,
+            border: 1px solid $clr,
+            pd-x: 30px,
+            pd-y: 15px,
+            fz: 20px,
+            fw: 500,
+            brs: 8px
+    );
+  }
+
+  @else if $type == 'transparent' {
+    $clr: if($color == unset, $c-card-bg, $color);
+
+    @return (
+            bgc: transparent,
+            color: $clr,
+            border-color: $clr,
+            pd-x: 72px,
+            pd-y: 18px,
+            fz: 25px,
+            fw: 500,
+            brs: 8px
+    );
+  }
+
+  @return ();
+}
+
+@mixin use-button-style($type, $color: unset) {
+  $styles: getButtonStyles($type, $color);
+  @include hoverEffectButtons($type, map-get($styles, color), map-get($styles, bgc));
+  @include button-styles(
+                  map-get($styles, bgc),
+                  map-get($styles, color),
+                  map-get($styles, pd-x),
+                  map-get($styles, pd-y),
+                  map-get($styles, border),
+                  map-get($styles, fz),
+                  map-get($styles, fw),
+                  map-get($styles, brs)
+  );
+}
+
+@mixin button-styles(
+  $bgc,
+  $color,
+  $pd-x: 30px,
+  $pd-y: 15px,
+  $border: $color,
+  $fz: 20px,
+  $fw: 500,
+  $brs: 8px
+) {
+  background-color: $bgc;
+  color: $color;
+  border: $border 1px solid;
+  padding: $pd-y $pd-x;
+  border-radius: $brs;
+  font-weight: $fw;
+  font-size: $fz;
+  cursor: pointer;
+  outline-offset: 2px;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+  text-align: center;
+  user-select: none;
+  white-space: nowrap;
+}
+
+@mixin flex(
+  $direction: row,
+  $justify: center,
+  $align: center,
+  $wrap: nowrap,
+  $gap-y: 0,
+  $gap-x: 0,
+  $break: true,
+  $breakpoint: $screen-xs-max
+) {
+  display: flex;
+  flex-direction: $direction;
+  justify-content: $justify;
+  align-items: $align;
+  flex-wrap: $wrap;
+  gap: $gap-y $gap-x;
+
+  @if $break {
+    @if $direction == row {
+      @media screen and (max-width: $breakpoint) {
+        flex-direction: column;
+      }
+    } @else if $direction == column {
+      @media screen and (max-width: $breakpoint) {
+        flex-direction: row;
+      }
+    }
+  }
+}
+
+@mixin hoverEffectButtons($type, $color, $bgc) {
+  @media screen and (hover: hover) {
+    transition: all 0.3s ease-in-out;
+
+    @if $type == 'login' or $type == 'lang' {
+      &:hover {
+        background-color: darken($c-promo-bg, 10%);
+        color: darken($c-card-bg, 10%);
+      }
+    } @else if $type == 'secondary' or $type == 'primary' {
+      &:hover {
+        background-color: lighten($color, 20%);
+        color: $bgc;
+        border-color: lighten($color, 20%);
+      }
+    } @else if $type == 'transparent' {
+      $hoverBgc: if($color == $c-card-bg, $c-title-color, $color);
+      &:hover {
+        background-color: lighten($color, 20%);
+        color: $hoverBgc;
+        border-color: lighten($color, 20%);
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+@mixin hoverEffectLinks($pos: relative, $color: $c-title-color, $opacity: 0.7) {
+  position: $pos;
+  display: inline-block;
+
+  &::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    height: 2px;
+    width: 0;
+    background-color: $color;
+    transition: width 0.3s ease-in-out, color 0.3s ease-in-out, opacity 0.3s ease-in-out;
+  }
+
+  &:hover::after {
+    @media screen and (hover: hover) {
+      width: 100%;
+    }
+  }
+
+  &:hover {
+    @media screen and (hover: hover) {
+      color: $color;
+      opacity: $opacity;
+    }
+  }
+}
+
+.list-link {
+  @include hoverEffectLinks;
+}
+
+.opacity-hover:hover {
+  @media screen and (hover: hover) {
+    opacity: 0.7;
+  }
+}
+
+.menu-item:hover,
+.menu-item:active,
+.menu-item:focus {
+  .menu-link {
+    @media screen and (hover: hover) {
+      color: $c-promo-bg !important;
+    }
+  }
+}
+
+.footer-link {
+  @include hoverEffectLinks($opacity: 1);
+}

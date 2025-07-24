@@ -4,13 +4,31 @@
 @import "settings/variables";
 
 // mixins
-// your files here
+@import "tools/mixins";
 
 // generic
+@import "generic/reset";
 @import "generic/base";
 
 // elements
-// your files here
+@import "elements/headings";
+@import "elements/texts";
+@import "elements/links";
+@import "elements/image";
+
+// objects
+@import "objects/container";
 
 // components
-// your files here
+@import "components/btn";
+@import "components/header";
+@import "components/mobile-menu";
+@import "components/intro";
+@import "components/breadcrumbs";
+@import "components/cards";
+@import "components/recomendation";
+@import "components/mobile-app";
+@import "components/achievements";
+@import "components/promo";
+@import "components/contacts";
+@import "components/footer";
