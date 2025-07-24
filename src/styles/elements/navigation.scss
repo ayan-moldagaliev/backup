@@ -1,0 +1,57 @@
+.navigation {
+  &__list {
+    @include flex(row, space-between, center, wrap, $break: false, $gap-y: 20px);
+    padding: 30px 50px;
+    background-color: $c-card-bg;
+    border-radius: 15px;
+
+    @media screen and (max-width: $screen-md-max) {
+      padding: 30px 20px;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      background-color: transparent;
+      justify-content: center;
+      gap: 10px;
+      padding: 0;
+    }
+  }
+
+  &__item {
+    @media screen and (max-width: $screen-xs-max) {
+      background-color: $c-card-bg;
+      padding: 10px;
+      border-radius: 10px;
+    }
+  }
+
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1;
+    color: $c-title-color;
+    transition: color 0.3s ease-in-out, opacity 0.3s ease-in-out;
+
+    @media screen and (max-width: $screen-md-max) {
+      font-size: 16px;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      font-size: 13px;
+      gap: 5px;
+    }
+  }
+
+  &__icon {
+    width: 24px;
+    height: 24px;
+
+    @media screen and (max-width: $screen-xs-max) {
+      width: 20px;
+      height: 20px;
+    }
+  }
+}

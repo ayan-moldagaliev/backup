@@ -1,0 +1,92 @@
+.achievements {
+  &__heading {
+    position: relative;
+  }
+
+  &__wrapper {
+    display: flex;
+    gap: 15px;
+
+    @media screen and (max-width: $screen-xs-max) {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
+    }
+  }
+
+  &__item {
+    @include flex(column, space-between, center, $break: false);
+    width: 100%;
+    min-height: 320px;
+    border-radius: 15px;
+    background-color: $c-slider-card;
+    padding: 30px 20px;
+    box-sizing: border-box;
+
+    @media screen and (max-width: $screen-xs-max) {
+      min-width: 270px;
+      justify-content: center;
+
+      &:nth-child(2) {
+        order: -1;
+      }
+    }
+
+    &-image {
+      height: 150px;
+      width: auto;
+
+      img {
+        display: block;
+        width: auto;
+        height: 100%;
+        object-fit: contain;
+      }
+
+      @media screen and (max-width: $screen-sm-max) {
+        height: 120px;
+      }
+    }
+
+    &-text {
+      max-width: 250px;
+      margin: 0 auto;
+      text-align: center;
+      font-size: 15px;
+      font-weight: 400;
+      color: $c-title-color;
+
+      @media screen and (max-width: $screen-sm-max) {
+        font-size: 13px;
+      }
+    }
+  }
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  outline: none;
+
+  svg {
+    display: block;
+    width: auto;
+    height: auto;
+
+    @media screen and (max-width: $screen-xs-max) {
+      width: 15px;
+      height: 20px;
+    }
+  }
+}

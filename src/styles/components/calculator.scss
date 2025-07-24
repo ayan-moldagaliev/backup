@@ -1,0 +1,49 @@
+.calculator {
+  &__tabs {
+    width: fit-content;
+    height: fit-content;
+    margin: 25px auto 40px auto;
+
+    @media screen and (max-width: $screen-xs-max) {
+      margin-bottom: 25px;
+    }
+  }
+
+  &__tab {
+    display: inline-block;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19.2px;
+    padding: 12px 35px;
+    border: 1px solid $c-title-color;
+    border-radius: 7px;
+    flex-grow: 1;
+    margin-right: 20px;
+    cursor: pointer;
+    transition: background, color, border 3s ease-in-out;
+
+    &:last-child {
+      margin-right: 0;
+    }
+
+    &.active {
+      background-color: darken($c-social-link, 10%);
+      color: $c-card-bg;
+      border: 1px solid darken($c-social-link, 10%);
+    }
+
+    &:hover {
+      background-color: $c-social-link;
+      color: $c-card-bg;
+      border: 1px solid $c-social-link;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      padding: 10px;
+    }
+  }
+}
+
+.bp6-tab-indicator-wrapper {
+  display: none;
+}

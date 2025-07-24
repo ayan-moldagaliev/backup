@@ -1,0 +1,66 @@
+.contacts {
+  padding: 50px 0 15px;
+
+  @media screen and (max-width: $screen-xs-max) {
+    padding: 25px 0 0;
+  }
+
+  .wrapper {
+    @include flex(row, space-between, center, wrap, $gap-y: 20px);
+    background-color: $c-card-bg;
+    padding: 25px 50px;
+    border-radius: 20px;
+
+    @media screen and (max-width: $screen-md-max) {
+      padding: 25px 20px;
+    }
+    @media screen and (max-width: $screen-xs-max) {
+      padding: 25px 0;
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+  }
+
+  .socials {
+    @include flex(row, flex-start, center, $gap-x: 20px, $break: false);
+  }
+
+  &__info {
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+
+    @media screen and (max-width: $screen-md-max) {
+      gap: 10px;
+    }
+    @media screen and (max-width: $screen-xs-max) {
+      order: -1;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+  }
+
+  &__phone {
+    font-size: 38px;
+    line-height: 100%;
+    font-weight: 700;
+    color: $c-title-color;
+
+    @media screen and (max-width: $screen-md-max) {
+      font-size: 36px;
+    }
+    @media screen and (max-width: $screen-sm-max) {
+      font-size: 30px;
+    }
+    @media screen and (max-width: $screen-xs-max) {
+      font-size: 28px;
+    }
+  }
+
+  &__time {
+    font-size: 18px;
+    line-height: 21px;
+    color: $c-footer-text;
+  }
+}

@@ -1,13 +1,15 @@
 // libraries
 import type { FC } from 'react';
-// assets
-import ThumbIcon from 'assets/icons/thumbs_up_icon.svg?react';
+import { BrowserRouter } from 'react-router-dom';
+import ScrollToTop from 'components/common/ScrollToTop';
+import Layout from 'components/layout';
 
-const App: FC = () => (
-  <h1>
-    <ThumbIcon />
-    Welcome to React App + TS + Vite
-  </h1>
+type AppProps = {};
+const App: FC<AppProps> = () => (
+  <BrowserRouter>
+    <ScrollToTop />
+    <Layout />
+  </BrowserRouter>
 );
 
 export default App;

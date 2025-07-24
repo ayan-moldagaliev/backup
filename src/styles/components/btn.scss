@@ -1,0 +1,76 @@
+@mixin button-responsive(
+  $bp: $screen-md-max,
+  $pd-y: 15px,
+  $pd-x: 20px,
+  $fz: 14px
+) {
+  @media screen and (max-width: $bp) {
+    padding: $pd-y $pd-x;
+    font-size: $fz;
+  }
+}
+
+.btn {
+  &--login {
+    @include use-button-style("login");
+
+    @media screen and (max-width: $screen-xs-max) {
+      @include button-styles(
+        $bgc: $c-card-bg,
+        $color: $c-title-color,
+        $border: 1px solid $c-title-color,
+        $pd-x: 12px,
+        $pd-y: 6px,
+        $fz: 12px
+      );
+    }
+  }
+
+  &--lang {
+    @include use-button-style("lang", $color: $c-title-color);
+
+    @media screen and (max-width: $screen-md-max) {
+      font-size: 14px;
+    }
+
+    @media screen and (max-width: $screen-xs-max) {
+      display: none;
+    }
+  }
+
+  &--primary {
+    @include use-button-style("primary");
+    @include button-responsive;
+  }
+
+  &-primary-calculator {
+    @include use-button-style("primary");
+
+    &:hover {
+      background-color: $c-promo-bg;
+      color: $c-card-bg;
+      opacity: 0.5;
+    }
+  }
+
+  &--secondary {
+    @include use-button-style("secondary");
+    @include button-responsive;
+
+    @include button-responsive($bp: $screen-xs-max, $pd-y: 8px, $pd-x: 16px);
+  }
+
+  &--transparent {
+    @include use-button-style("transparent", $c-card-bg);
+  }
+
+  &--map {
+    display: flex;
+    gap: 10px;
+    color: $c-title-color;
+
+    @media screen and (max-width: $screen-xs-max) {
+      display: none;
+    }
+  }
+}
