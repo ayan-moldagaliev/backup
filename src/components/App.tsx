@@ -1,16 +1,10 @@
 // libraries
 import type { FC } from 'react';
 // components
-import AnimationPractice from 'components/AnimationPractice';
-import CSSPractice from 'components/CSSPractice';
-import SCSSPractice from 'components/SCSSPractice';
+import TodoApp from 'components/TodoApp';
 
 const App: FC = () => (
-  <>
-    <CSSPractice />
-    <SCSSPractice />
-    <AnimationPractice />
-  </>
+  <TodoApp />
 );
 
 export default App;
