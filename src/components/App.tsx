@@ -14,6 +14,7 @@ type FormErrors = Partial<FormData>;
 const MIN_PASSWORD_LENGTH = 6;
 
 const App: FC = () => {
+  // fake change
   // // Форма с неконтролируемыми компонентами
   // const emailRef = useRef<HTMLInputElement>(null);
   // const passwordRef = useRef<HTMLInputElement>(null);
