@@ -1,13 +1,29 @@
-// libraries
-import type { FC } from 'react';
-// assets
-import ThumbIcon from 'assets/icons/thumbs_up_icon.svg?react';
+import { type FC, useCallback, useState } from 'react';
+import FilterForm from 'components/FilterForm';
+import Table from 'components/Table';
+import type { Item, Pagination } from 'types';
 
-const App: FC = () => (
-  <h1>
-    <ThumbIcon />
-    Welcome to React App + TS + Vite
-  </h1>
-);
+type TableData = {
+  data: Item[];
+  pagination: Pagination;
+};
+
+const App: FC<{}> = () => {
+  const [tableData, setTableData] = useState<TableData>({
+    data: [],
+    pagination: { page: 1, pageSize: 10, totalPages: 1 },
+  });
+
+  const handleFetchedData = useCallback((fetchedData: TableData) => {
+    setTableData(fetchedData);
+  }, []);
+
+  return (
+    <main>
+      <FilterForm onFetchedData={handleFetchedData} />
+      <Table data={tableData} />
+    </main>
+  );
+};
 
 export default App;

@@ -3,14 +3,9 @@
 @import "settings/fonts";
 @import "settings/variables";
 
-// mixins
-// your files here
-
 // generic
 @import "generic/base";
 
-// elements
-// your files here
-
 // components
-// your files here
+@import "components/filters";
+@import "components/table";

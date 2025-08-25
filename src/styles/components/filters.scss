@@ -1,0 +1,93 @@
+.filter-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $spacing-lg;
+  margin-bottom: 1.5rem;
+  padding: $spacing-xl;
+  border: 1px solid $color-neutral-200;
+  border-radius: $radius-lg;
+  background: $color-neutral-50;
+  font-family: $font-family-base;
+
+  label,
+  legend {
+    font-weight: bold;
+    font-size: $font-size-base;
+    color: $color-neutral-700;
+    margin-bottom: $spacing-xs;
+  }
+
+  input,
+  select {
+    padding: $spacing-sm $spacing-md;
+    border: 1px solid $color-neutral-300;
+    border-radius: $radius-md;
+    font-size: $font-size-base;
+    color: $color-neutral-900;
+    background: white;
+    transition: border-color 0.2s, box-shadow 0.2s;
+
+    &:focus {
+      border-color: $color-primary;
+      box-shadow: 0 0 0 3px rgba($color-primary, 0.2);
+      outline: none;
+    }
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 220px;
+    gap: $spacing-sm;
+    border: none;
+  }
+
+  .form-actions {
+    display: flex;
+    align-items: flex-end;
+    gap: $spacing-md;
+  }
+
+  .form-field {
+    display: flex;
+    align-items: center;
+    gap: $spacing-sm;
+  }
+
+  button {
+    padding: 0.6rem 1.2rem;
+    border-radius: $radius-md;
+    border: 1px solid transparent;
+    font-size: $font-size-base;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, border-color 0.2s;
+
+    &[type="submit"] {
+      background: $color-primary;
+      border-color: $color-primary;
+      color: #fff;
+
+      &:hover {
+        background: $color-primary-hover;
+        border-color: $color-primary-hover;
+      }
+    }
+
+    &.reset {
+      background: $color-neutral-500;
+      border-color: $color-neutral-500;
+      color: #fff;
+
+      &:hover {
+        background: $color-neutral-600;
+        border-color: $color-neutral-600;
+      }
+    }
+
+    &:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+  }
+}

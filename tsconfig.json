@@ -20,5 +20,5 @@
     "allowJs": true,
     "verbatimModuleSyntax": true
   },
-  "include": ["src", "generate-svg-sprite.ts"]
+  "include": ["src", "generate-svg-sprite.ts", "types", "vite.config.ts"],
 }
